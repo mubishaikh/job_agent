@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "Mubasshir_Shaikh_Amazon_CoverLetter_doc",
+      "label": "Mubasshir-Shaikh-Amazon-Coverletter",
+      "file_type": "document",
+      "source_file": "backend/resumes/Mubasshir_Shaikh_Amazon_CoverLetter.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "debug_bayt_doc",
+      "label": "Debug-Bayt",
+      "file_type": "document",
+      "source_file": "backend/debug_bayt.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "debug_gulftalent_doc",
+      "label": "Debug-Gulftalent",
+      "file_type": "document",
+      "source_file": "backend/debug_gulftalent.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "CLAUDE_doc",
+      "label": "Claude",
+      "file_type": "document",
+      "source_file": "frontend/CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "metadata_data",
+      "label": "Metadata Data",
+      "file_type": "document",
+      "source_file": "backend/playwright_profile/component_crx_cache/metadata.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [],
+  "hyperedges": [],
+  "input_tokens": 738,
+  "output_tokens": 50
+}

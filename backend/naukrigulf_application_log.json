@@ -1,0 +1,132 @@
+[
+  {
+    "job": {
+      "title": "JOBS",
+      "company": "Shutdown JobsErbil JobsJava JobsPublic Health JobsHR JobsForklift Operator JobsOptometrist JobsDoctor JobsMarketing JobsArabic Teacher JobsFood Beverage JobsSales Executive JobsAfrica JobsBiochemistry JobsSocial Worker JobsNeom Jobs",
+      "location": "Popular Searches",
+      "url": "https://www.naukrigulf.com/browse-jobs-in-gulf",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.696778"
+    },
+    "status": "FAILED",
+    "timestamp": "2026-05-24T04:54:11.048568"
+  },
+  {
+    "job": {
+      "title": "Part Time Jobs In Dubai",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/part-time-jobs-in-dubai",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.696778"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:54:37.723820"
+  },
+  {
+    "job": {
+      "title": "Accountant Jobs In Dubai",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/accountant-jobs-in-dubai",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:54:56.748159"
+  },
+  {
+    "job": {
+      "title": "Part Time Jobs In Abu Dhabi",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/part-time-jobs-in-abu-dhabi",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:55:19.715617"
+  },
+  {
+    "job": {
+      "title": "Airport Jobs in Dubai",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/airport-jobs-in-dubai",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:55:46.745662"
+  },
+  {
+    "job": {
+      "title": "Fresher Jobs in Dubai",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/fresher-jobs-in-dubai",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:56:06.060294"
+  },
+  {
+    "job": {
+      "title": "Teaching Jobs In Dubai",
+      "company": "Target Company",
+      "location": "UAE",
+      "url": "https://www.naukrigulf.com/teaching-jobs-in-dubai",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:56:30.265736"
+  },
+  {
+    "job": {
+      "title": "IT Engineer (Network, Servers & Security)",
+      "company": "STERLING SYSTEMATIC AI FZE LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "url": "https://www.naukrigulf.com/it-engineer-jobs-in-dubai-uae-in-sterling-systematic-ai-fze-llc-0-to-5-years-n-cd-346911-jid-230526000849",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:56:49.792167"
+  },
+  {
+    "job": {
+      "title": "Sales Executive – IT Staff Outsourcing",
+      "company": "TRASOL SOFTWARE SYSTEMS L.L.C",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "url": "https://www.naukrigulf.com/sales-executive-it-staff-outsourcing-jobs-in-dubai-uae-in-trasol-software-systems-l-l-c-3-to-7-years-n-cd-278974-jid-220526000915",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:57:08.962427"
+  },
+  {
+    "job": {
+      "title": "IT/Network Engineer",
+      "company": "Fintrek Marketing",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "url": "https://www.naukrigulf.com/it-network-engineer-jobs-in-dubai-uae-in-fintrek-marketing-2-to-8-years-n-cd-193763-jid-230526000160",
+      "source": "Naukrigulf",
+      "keyword": "Associate Director IT",
+      "scraped_at": "2026-05-24T04:41:51.697295"
+    },
+    "status": "MANUAL_INTERVENTION_REQUIRED",
+    "timestamp": "2026-05-24T04:57:28.876350"
+  }
+]

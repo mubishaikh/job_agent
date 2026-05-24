@@ -1,0 +1,491 @@
+{
+  "communities": {
+    "0": [
+      "api_jobs_apply_naukri_batch",
+      "api_jobs_apply_naukri_single",
+      "api_jobs_apply_naukrigulf_batch",
+      "api_jobs_apply_naukrigulf_single",
+      "api_jobs_applyrequest",
+      "api_jobs_generate_recruiter_outreach",
+      "api_jobs_get_ats_results",
+      "api_jobs_get_discovered_jobs",
+      "api_jobs_get_scan_log",
+      "api_jobs_get_tailored_cover_letter",
+      "api_jobs_get_tailored_resume",
+      "api_jobs_outreachrequest",
+      "api_jobs_rationale_102",
+      "api_jobs_rationale_119",
+      "api_jobs_rationale_212",
+      "api_jobs_rationale_241",
+      "api_jobs_rationale_310",
+      "api_jobs_rationale_32",
+      "api_jobs_rationale_337",
+      "api_jobs_rationale_49",
+      "api_jobs_rationale_54",
+      "api_jobs_rationale_66",
+      "api_jobs_rationale_78",
+      "api_jobs_rationale_90",
+      "api_jobs_run_ats_scoring_endpoint",
+      "api_jobs_scan_jobs_stream",
+      "api_jobs_scanrequest",
+      "backend_app_api_jobs_py",
+      "basemodel"
+    ],
+    "1": [
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_clsx",
+      "frontend_package_dependencies_lucide_react",
+      "frontend_package_dependencies_next",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "frontend_package_dependencies_tailwind_merge",
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_eslint",
+      "frontend_package_devdependencies_eslint_config_next",
+      "frontend_package_devdependencies_tailwindcss",
+      "frontend_package_devdependencies_tailwindcss_postcss",
+      "frontend_package_devdependencies_types_node",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_types_react_dom",
+      "frontend_package_devdependencies_typescript",
+      "frontend_package_json",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_lint",
+      "frontend_package_scripts_start",
+      "frontend_package_version"
+    ],
+    "2": [
+      "frontend_tsconfig_compileroptions",
+      "frontend_tsconfig_compileroptions_allowjs",
+      "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "frontend_tsconfig_compileroptions_incremental",
+      "frontend_tsconfig_compileroptions_isolatedmodules",
+      "frontend_tsconfig_compileroptions_jsx",
+      "frontend_tsconfig_compileroptions_lib",
+      "frontend_tsconfig_compileroptions_module",
+      "frontend_tsconfig_compileroptions_moduleresolution",
+      "frontend_tsconfig_compileroptions_noemit",
+      "frontend_tsconfig_compileroptions_paths",
+      "frontend_tsconfig_compileroptions_plugins",
+      "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "frontend_tsconfig_compileroptions_skiplibcheck",
+      "frontend_tsconfig_compileroptions_strict",
+      "frontend_tsconfig_compileroptions_target",
+      "frontend_tsconfig_exclude",
+      "frontend_tsconfig_include",
+      "frontend_tsconfig_json",
+      "frontend_tsconfig_paths"
+    ],
+    "3": [
+      "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_check_already_applied",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_find_apply_button",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_init",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "agents_naukrigulf_applier_naukrigulfapplieragent_wait_for_hydration",
+      "agents_naukrigulf_applier_rationale_1",
+      "agents_naukrigulf_applier_rationale_120",
+      "agents_naukrigulf_applier_rationale_181",
+      "agents_naukrigulf_applier_rationale_300",
+      "agents_naukrigulf_applier_rationale_50",
+      "agents_naukrigulf_applier_rationale_62",
+      "agents_naukrigulf_applier_rationale_70",
+      "agents_naukrigulf_applier_rationale_99",
+      "backend_app_agents_naukrigulf_applier_py"
+    ],
+    "4": [
+      "agents_naukri_applier_naukriapplieragent",
+      "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "agents_naukri_applier_naukriapplieragent_check_already_applied",
+      "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "agents_naukri_applier_naukriapplieragent_find_apply_button",
+      "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "agents_naukri_applier_naukriapplieragent_init",
+      "agents_naukri_applier_naukriapplieragent_log",
+      "agents_naukri_applier_naukriapplieragent_wait_for_hydration",
+      "agents_naukri_applier_rationale_1",
+      "agents_naukri_applier_rationale_121",
+      "agents_naukri_applier_rationale_134",
+      "agents_naukri_applier_rationale_224",
+      "agents_naukri_applier_rationale_313",
+      "agents_naukri_applier_rationale_73",
+      "agents_naukri_applier_rationale_83",
+      "agents_naukri_applier_rationale_91",
+      "backend_app_agents_naukri_applier_py"
+    ],
+    "5": [
+      "backend_tests_test_main_py",
+      "tests_test_main_test_application_model_has_required_fields",
+      "tests_test_main_test_application_status_enum_values",
+      "tests_test_main_test_ats_scorer_returns_result",
+      "tests_test_main_test_health_check",
+      "tests_test_main_test_interview_prep_generates_materials",
+      "tests_test_main_test_jd_analysis_agent_returns_structured_output",
+      "tests_test_main_test_job_model_has_required_fields",
+      "tests_test_main_test_jobs_outreach_endpoint",
+      "tests_test_main_test_linkedin_content_generates_post",
+      "tests_test_main_test_llm_router_initialization",
+      "tests_test_main_test_llm_router_routes_orchestration_to_gemini",
+      "tests_test_main_test_llm_router_routes_parsing_to_ollama",
+      "tests_test_main_test_recruiter_outreach_generates_message",
+      "tests_test_main_test_resume_tailor_returns_latex"
+    ],
+    "6": [
+      "agents_job_discovery_jobdiscoveryagent",
+      "agents_job_discovery_jobdiscoveryagent_clear_log",
+      "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "agents_job_discovery_jobdiscoveryagent_get_status_log",
+      "agents_job_discovery_jobdiscoveryagent_init",
+      "agents_job_discovery_jobdiscoveryagent_log",
+      "agents_job_discovery_jobdiscoveryagent_run",
+      "agents_job_discovery_jobdiscoveryagent_scrape_jobs",
+      "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "agents_job_discovery_run_in_proactor_thread",
+      "backend_app_agents_job_discovery_py"
+    ],
+    "7": [
+      "agents_knowledge_base_knowledgebaseagent",
+      "agents_knowledge_base_knowledgebaseagent_ensure_collection",
+      "agents_knowledge_base_knowledgebaseagent_init",
+      "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "agents_knowledge_base_knowledgebaseagent_retrieve_relevant_memories",
+      "agents_knowledge_base_knowledgebaseagent_store_memory",
+      "agents_knowledge_base_rationale_29",
+      "agents_knowledge_base_rationale_33",
+      "agents_knowledge_base_rationale_55",
+      "backend_app_agents_knowledge_base_py",
+      "backend_app_core_vector_db_py",
+      "core_vector_db_get_qdrant_client"
+    ],
+    "8": [
+      "backend_run_naukrigulf_applier_create_dummy_pdf",
+      "backend_run_naukrigulf_applier_load_jobs",
+      "backend_run_naukrigulf_applier_main",
+      "backend_run_naukrigulf_applier_parse_score",
+      "backend_run_naukrigulf_applier_py",
+      "backend_run_naukrigulf_applier_rationale_1",
+      "backend_run_naukrigulf_applier_rationale_59",
+      "backend_run_naukrigulf_applier_rationale_67",
+      "backend_run_naukrigulf_applier_rationale_75"
+    ],
+    "9": [
+      "backend_app_utils_llm_router_py",
+      "utils_llm_router_llmrouter",
+      "utils_llm_router_llmrouter_generate_with_gemini",
+      "utils_llm_router_llmrouter_generate_with_ollama",
+      "utils_llm_router_llmrouter_init",
+      "utils_llm_router_llmrouter_route_task",
+      "utils_llm_router_rationale_65"
+    ],
+    "10": [
+      "agents_linkedin_applier_linkedinapplieragent",
+      "agents_linkedin_applier_linkedinapplieragent_apply_to_job",
+      "agents_linkedin_applier_linkedinapplieragent_handle_easy_apply",
+      "agents_linkedin_applier_linkedinapplieragent_handle_external_ats",
+      "agents_linkedin_applier_linkedinapplieragent_init",
+      "backend_app_agents_linkedin_applier_py"
+    ],
+    "11": [
+      "backend_app_models_application_py",
+      "base",
+      "models_application_application",
+      "models_application_applicationstatus",
+      "models_application_job",
+      "models_application_outreach"
+    ],
+    "12": [
+      "backend_local_ats_scorer_atsresult",
+      "backend_local_ats_scorer_atsresult_to_dict",
+      "backend_local_ats_scorer_main",
+      "backend_local_ats_scorer_py",
+      "backend_local_ats_scorer_rationale_1",
+      "backend_local_ats_scorer_score_job"
+    ],
+    "13": [
+      "backend_run_ats_scoring_load_profile",
+      "backend_run_ats_scoring_load_top_jobs",
+      "backend_run_ats_scoring_main",
+      "backend_run_ats_scoring_py",
+      "backend_run_ats_scoring_rationale_1",
+      "backend_run_ats_scoring_score_job"
+    ],
+    "14": [
+      "backend_run_naukri_applier_create_dummy_pdf",
+      "backend_run_naukri_applier_load_jobs",
+      "backend_run_naukri_applier_main",
+      "backend_run_naukri_applier_parse_score",
+      "backend_run_naukri_applier_py",
+      "backend_run_naukri_applier_rationale_1"
+    ],
+    "15": [
+      "app_layout_geistmono",
+      "app_layout_geistsans",
+      "app_layout_metadata",
+      "app_layout_rootlayout",
+      "frontend_src_app_layout_tsx"
+    ],
+    "16": [
+      "app_page_atsresult",
+      "app_page_dashboard",
+      "app_page_job",
+      "frontend_src_app_page_tsx"
+    ],
+    "17": [
+      "backend_debug_scraper_dump",
+      "backend_debug_scraper_main",
+      "backend_debug_scraper_py",
+      "backend_debug_scraper_rationale_1"
+    ],
+    "18": [
+      "backend_app_core_config_py",
+      "basesettings",
+      "core_config_config",
+      "core_config_settings"
+    ],
+    "19": [
+      "agents_ats_scorer_atsmatchscoringagent",
+      "agents_ats_scorer_atsmatchscoringagent_score_match",
+      "backend_app_agents_ats_scorer_py"
+    ],
+    "20": [
+      "agents_interview_prep_interviewprepagent",
+      "agents_interview_prep_interviewprepagent_generate_prep_materials",
+      "backend_app_agents_interview_prep_py"
+    ],
+    "21": [
+      "agents_jd_analyzer_jdanalysisagent",
+      "agents_jd_analyzer_jdanalysisagent_analyze",
+      "backend_app_agents_jd_analyzer_py"
+    ],
+    "22": [
+      "agents_linkedin_content_linkedincontentagent",
+      "agents_linkedin_content_linkedincontentagent_generate_post",
+      "backend_app_agents_linkedin_content_py"
+    ],
+    "23": [
+      "agents_recruiter_outreach_recruiteroutreachagent",
+      "agents_recruiter_outreach_recruiteroutreachagent_generate_outreach",
+      "backend_app_agents_recruiter_outreach_py"
+    ],
+    "24": [
+      "agents_resume_tailor_resumetailoringagent",
+      "agents_resume_tailor_resumetailoringagent_tailor_resume",
+      "backend_app_agents_resume_tailor_py"
+    ],
+    "25": [
+      "backend_run_job_search_colour",
+      "backend_run_job_search_main",
+      "backend_run_job_search_py"
+    ],
+    "26": [
+      "backend_app_core_database_py",
+      "core_database_get_db"
+    ],
+    "27": [
+      "app_main_health_check",
+      "backend_app_main_py"
+    ],
+    "28": [
+      "backend_playwright_profile_component_crx_cache_metadata_json",
+      "component_crx_cache_metadata_hashes"
+    ],
+    "29": [
+      "backend_playwright_profile_extensions_crx_cache_metadata_json",
+      "extensions_crx_cache_metadata_hashes"
+    ],
+    "30": [
+      "backend_run_linkedin_applier_main",
+      "backend_run_linkedin_applier_py"
+    ],
+    "31": [
+      "backend_run_resume_tailor_main",
+      "backend_run_resume_tailor_py"
+    ],
+    "32": [
+      "frontend_eslint_config_eslintconfig",
+      "frontend_eslint_config_mjs"
+    ],
+    "33": [
+      "frontend_next_config_nextconfig",
+      "frontend_next_config_ts"
+    ],
+    "34": [
+      "frontend_postcss_config_config",
+      "frontend_postcss_config_mjs"
+    ],
+    "35": [
+      "job_agent_step1_find_graphifypython",
+      "step1_ps1"
+    ],
+    "36": [
+      "frontend_src_lib_utils_ts",
+      "lib_utils_cn"
+    ],
+    "37": [
+      "step2_ps1"
+    ],
+    "38": [
+      "backend_analyse_jobs_py"
+    ],
+    "39": [
+      "backend_ats_results_json"
+    ],
+    "40": [
+      "backend_ats_scored_results_json"
+    ],
+    "41": [
+      "backend_discovered_jobs_json"
+    ],
+    "42": [
+      "backend_inspect_html_py"
+    ],
+    "43": [
+      "backend_naukrigulf_application_log_json"
+    ],
+    "44": [
+      "backend_tests_init_py"
+    ],
+    "45": [
+      "frontend_next_env_d_ts"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07389162561576355,
+    "1": 0.08,
+    "2": 0.1,
+    "3": 0.16374269005847952,
+    "4": 0.16374269005847952,
+    "5": 0.13333333333333333,
+    "6": 0.3333333333333333,
+    "7": 0.21212121212121213,
+    "8": 0.3055555555555556,
+    "9": 0.38095238095238093,
+    "10": 0.4666666666666667,
+    "11": 0.4666666666666667,
+    "12": 0.5333333333333333,
+    "13": 0.5333333333333333,
+    "14": 0.5333333333333333,
+    "15": 0.4,
+    "16": 0.5,
+    "17": 0.6666666666666666,
+    "18": 0.5,
+    "19": 0.6666666666666666,
+    "20": 0.6666666666666666,
+    "21": 0.6666666666666666,
+    "22": 0.6666666666666666,
+    "23": 0.6666666666666666,
+    "24": 0.6666666666666666,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0
+  },
+  "gods": [
+    {
+      "id": "frontend_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent",
+      "label": "JobDiscoveryAgent",
+      "degree": 11
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "label": "NaukriGulfApplierAgent",
+      "degree": 11
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent",
+      "label": "NaukriApplierAgent",
+      "degree": 11
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent",
+      "label": "KnowledgeBaseAgent",
+      "degree": 6
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent",
+      "label": "LinkedInApplierAgent",
+      "degree": 5
+    },
+    {
+      "id": "utils_llm_router_llmrouter",
+      "label": "LLMRouter",
+      "degree": 5
+    },
+    {
+      "id": "frontend_package_scripts",
+      "label": "scripts",
+      "degree": 5
+    },
+    {
+      "id": "backend_run_ats_scoring_main",
+      "label": "main()",
+      "degree": 4
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_load_jobs",
+      "label": "_load_jobs()",
+      "degree": 4
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Diagnostic script — dumps the raw HTML from Bayt & GulfTalent so we can identify`, `local_ats_scorer.py ------------------- Offline, rule-based ATS scorer. No Gemin`, `run_ats_scoring.py ------------------ Scores the top relevant jobs from discover` to the rest of the system?",
+      "why": "90 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07389162561576355 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 5` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

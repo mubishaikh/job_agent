@@ -1,0 +1,5996 @@
+﻿{
+  "nodes": [
+    {
+      "id": "step1_ps1",
+      "label": "step1.ps1",
+      "file_type": "code",
+      "source_file": "step1.ps1",
+      "source_location": "L1"
+    },
+    {
+      "id": "job_agent_step1_find_graphifypython",
+      "label": "Find-GraphifyPython()",
+      "file_type": "code",
+      "source_file": "step1.ps1",
+      "source_location": "L4"
+    },
+    {
+      "id": "step2_ps1",
+      "label": "step2.ps1",
+      "file_type": "code",
+      "source_file": "step2.ps1",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_analyse_jobs_py",
+      "label": "analyse_jobs.py",
+      "file_type": "code",
+      "source_file": "backend\\analyse_jobs.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_ats_results_json",
+      "label": "ats_results.json",
+      "file_type": "code",
+      "source_file": "backend\\ats_results.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_ats_scored_results_json",
+      "label": "ats_scored_results.json",
+      "file_type": "code",
+      "source_file": "backend\\ats_scored_results.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_debug_scraper_py",
+      "label": "debug_scraper.py",
+      "file_type": "code",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_debug_scraper_dump",
+      "label": "dump()",
+      "file_type": "code",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L18"
+    },
+    {
+      "id": "backend_debug_scraper_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L48"
+    },
+    {
+      "id": "backend_debug_scraper_rationale_1",
+      "label": "Diagnostic script — dumps the raw HTML from Bayt & GulfTalent so we can identify",
+      "file_type": "rationale",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_discovered_jobs_json",
+      "label": "discovered_jobs.json",
+      "file_type": "code",
+      "source_file": "backend\\discovered_jobs.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_inspect_html_py",
+      "label": "inspect_html.py",
+      "file_type": "code",
+      "source_file": "backend\\inspect_html.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_local_ats_scorer_py",
+      "label": "local_ats_scorer.py",
+      "file_type": "code",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_local_ats_scorer_atsresult",
+      "label": "ATSResult",
+      "file_type": "code",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L61"
+    },
+    {
+      "id": "backend_local_ats_scorer_atsresult_to_dict",
+      "label": ".to_dict()",
+      "file_type": "code",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L77"
+    },
+    {
+      "id": "backend_local_ats_scorer_score_job",
+      "label": "score_job()",
+      "file_type": "code",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L81"
+    },
+    {
+      "id": "backend_local_ats_scorer_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L177"
+    },
+    {
+      "id": "backend_local_ats_scorer_rationale_1",
+      "label": "local_ats_scorer.py ------------------- Offline, rule-based ATS scorer. No Gemin",
+      "file_type": "rationale",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_naukrigulf_application_log_json",
+      "label": "naukrigulf_application_log.json",
+      "file_type": "code",
+      "source_file": "backend\\naukrigulf_application_log.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_ats_scoring_py",
+      "label": "run_ats_scoring.py",
+      "file_type": "code",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_ats_scoring_load_profile",
+      "label": "load_profile()",
+      "file_type": "code",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L33"
+    },
+    {
+      "id": "backend_run_ats_scoring_load_top_jobs",
+      "label": "load_top_jobs()",
+      "file_type": "code",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L37"
+    },
+    {
+      "id": "backend_run_ats_scoring_score_job",
+      "label": "score_job()",
+      "file_type": "code",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "backend_run_ats_scoring_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L79"
+    },
+    {
+      "id": "backend_run_ats_scoring_rationale_1",
+      "label": "run_ats_scoring.py ------------------ Scores the top relevant jobs from discover",
+      "file_type": "rationale",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_job_search_py",
+      "label": "run_job_search.py",
+      "file_type": "code",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_job_search_colour",
+      "label": "colour()",
+      "file_type": "code",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "backend_run_job_search_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "backend_run_linkedin_applier_py",
+      "label": "run_linkedin_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_linkedin_applier_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L19"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_py",
+      "label": "run_naukrigulf_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_create_dummy_pdf",
+      "label": "_create_dummy_pdf()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L58"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_parse_score",
+      "label": "_parse_score()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L66"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_load_jobs",
+      "label": "_load_jobs()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L74"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L148"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_rationale_1",
+      "label": "run_naukrigulf_applier.py ========================= Standalone runner for the Na",
+      "file_type": "rationale",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_rationale_59",
+      "label": "Create a placeholder PDF if no real PDF exists.",
+      "file_type": "rationale",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L59"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_rationale_67",
+      "label": "Extract integer from strings like '88%' or '88'.",
+      "file_type": "rationale",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L67"
+    },
+    {
+      "id": "backend_run_naukrigulf_applier_rationale_75",
+      "label": "Load jobs for application.     Primary source: ats_results.json (scored)     Fal",
+      "file_type": "rationale",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L75"
+    },
+    {
+      "id": "backend_run_naukri_applier_py",
+      "label": "run_naukri_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_naukri_applier_create_dummy_pdf",
+      "label": "_create_dummy_pdf()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "backend_run_naukri_applier_parse_score",
+      "label": "_parse_score()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L57"
+    },
+    {
+      "id": "backend_run_naukri_applier_load_jobs",
+      "label": "_load_jobs()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L64"
+    },
+    {
+      "id": "backend_run_naukri_applier_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L119"
+    },
+    {
+      "id": "backend_run_naukri_applier_rationale_1",
+      "label": "run_naukri_applier.py ===================== Standalone runner for the Naukri.com",
+      "file_type": "rationale",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_resume_tailor_py",
+      "label": "run_resume_tailor.py",
+      "file_type": "code",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_run_resume_tailor_main",
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L15"
+    },
+    {
+      "id": "backend_app_main_py",
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_main_health_check",
+      "label": "health_check()",
+      "file_type": "code",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L24"
+    },
+    {
+      "id": "backend_app_agents_ats_scorer_py",
+      "label": "ats_scorer.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_ats_scorer_atsmatchscoringagent",
+      "label": "ATSMatchScoringAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_ats_scorer_atsmatchscoringagent_score_match",
+      "label": ".score_match()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_agents_interview_prep_py",
+      "label": "interview_prep.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_interview_prep_interviewprepagent",
+      "label": "InterviewPrepAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_interview_prep_interviewprepagent_generate_prep_materials",
+      "label": ".generate_prep_materials()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_agents_jd_analyzer_py",
+      "label": "jd_analyzer.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_jd_analyzer_jdanalysisagent",
+      "label": "JDAnalysisAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_jd_analyzer_jdanalysisagent_analyze",
+      "label": ".analyze()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_agents_job_discovery_py",
+      "label": "job_discovery.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_job_discovery_run_in_proactor_thread",
+      "label": "run_in_proactor_thread()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent",
+      "label": "JobDiscoveryAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L48"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_log",
+      "label": "._log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L53"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_get_status_log",
+      "label": ".get_status_log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L60"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_clear_log",
+      "label": ".clear_log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L63"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "label": "._get_browser_context()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L66"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "label": ".scrape_naukrigulf()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L102"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "label": ".scrape_linkedin()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L177"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "label": ".scrape_naukri()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L214"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_run",
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L274"
+    },
+    {
+      "id": "agents_job_discovery_jobdiscoveryagent_scrape_jobs",
+      "label": ".scrape_jobs()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L356"
+    },
+    {
+      "id": "backend_app_agents_knowledge_base_py",
+      "label": "knowledge_base.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent",
+      "label": "KnowledgeBaseAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent_ensure_collection",
+      "label": "._ensure_collection()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "label": "._mock_embed()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L28"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent_store_memory",
+      "label": ".store_memory()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L32"
+    },
+    {
+      "id": "agents_knowledge_base_knowledgebaseagent_retrieve_relevant_memories",
+      "label": ".retrieve_relevant_memories()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "agents_knowledge_base_rationale_29",
+      "label": "Mock embedding function. Replace with actual LLM embedding call.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L29"
+    },
+    {
+      "id": "agents_knowledge_base_rationale_33",
+      "label": "Stores a memory (e.g., past application, recruiter chat) in the vector DB.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L33"
+    },
+    {
+      "id": "agents_knowledge_base_rationale_55",
+      "label": "Retrieves semantically relevant memories.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L55"
+    },
+    {
+      "id": "backend_app_agents_linkedin_applier_py",
+      "label": "linkedin_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent",
+      "label": "LinkedInApplierAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent_handle_easy_apply",
+      "label": "._handle_easy_apply()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent_handle_external_ats",
+      "label": "._handle_external_ats()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L56"
+    },
+    {
+      "id": "agents_linkedin_applier_linkedinapplieragent_apply_to_job",
+      "label": ".apply_to_job()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L62"
+    },
+    {
+      "id": "backend_app_agents_linkedin_content_py",
+      "label": "linkedin_content.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_linkedin_content_linkedincontentagent",
+      "label": "LinkedInContentAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_linkedin_content_linkedincontentagent_generate_post",
+      "label": ".generate_post()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_agents_naukrigulf_applier_py",
+      "label": "naukrigulf_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "label": "NaukriGulfApplierAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L52"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "label": "._log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L57"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_wait_for_hydration",
+      "label": "._wait_for_hydration()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L61"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "label": "._ensure_logged_in()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L69"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_find_apply_button",
+      "label": "._find_apply_button()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L98"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_check_already_applied",
+      "label": "._check_already_applied()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L109"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "label": "._handle_application_form()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L119"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "label": ".apply_to_job()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L174"
+    },
+    {
+      "id": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "label": ".apply_batch()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L293"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_1",
+      "label": "NaukriGulf Applier Agent ======================== Automates job application on N",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_50",
+      "label": "Playwright-based applier for Naukrigulf job listings.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_62",
+      "label": "Naukrigulf is a React SPA — wait for client-side rendering.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L62"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_70",
+      "label": "Check if the user is logged into Naukrigulf.         Returns True if already log",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L70"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_99",
+      "label": "Return the first visible Apply button, or None.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L99"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_120",
+      "label": "After the Apply button is clicked, handle the subsequent form steps:           -",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L120"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_181",
+      "label": "Apply to a single Naukrigulf job URL.          Parameters         ----------",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L181"
+    },
+    {
+      "id": "agents_naukrigulf_applier_rationale_300",
+      "label": "Apply to a list of jobs sequentially.          Parameters         ----------",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L300"
+    },
+    {
+      "id": "backend_app_agents_naukri_applier_py",
+      "label": "naukri_applier.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent",
+      "label": "NaukriApplierAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L72"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L75"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_log",
+      "label": "._log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L78"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_wait_for_hydration",
+      "label": "._wait_for_hydration()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L82"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "label": "._ensure_logged_in()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L90"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_check_already_applied",
+      "label": "._check_already_applied()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L110"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_find_apply_button",
+      "label": "._find_apply_button()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L120"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "label": "._handle_application_form()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L131"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "label": ".apply_to_job()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L217"
+    },
+    {
+      "id": "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "label": ".apply_batch()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L306"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_1",
+      "label": "Naukri.com Applier Agent ======================== Automates job applications on",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_73",
+      "label": "Playwright-based applier for Naukri.com job listings.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L73"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_83",
+      "label": "Naukri.com is a React SPA — wait for client-side content.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L83"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_91",
+      "label": "Detect if Naukri is asking for login and pause for manual sign-in.         Retur",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L91"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_121",
+      "label": "Return the first visible Apply button, or None.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L121"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_134",
+      "label": "After clicking Apply, navigate any modal / multi-step form.         Returns: REA",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L134"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_224",
+      "label": "Apply to a single Naukri.com job.          Returns         -------         str —",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L224"
+    },
+    {
+      "id": "agents_naukri_applier_rationale_313",
+      "label": "Apply to multiple Naukri jobs sequentially.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L313"
+    },
+    {
+      "id": "backend_app_agents_recruiter_outreach_py",
+      "label": "recruiter_outreach.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_recruiter_outreach_recruiteroutreachagent",
+      "label": "RecruiterOutreachAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_recruiter_outreach_recruiteroutreachagent_generate_outreach",
+      "label": ".generate_outreach()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_agents_resume_tailor_py",
+      "label": "resume_tailor.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_resume_tailor_resumetailoringagent",
+      "label": "ResumeTailoringAgent",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "agents_resume_tailor_resumetailoringagent_tailor_resume",
+      "label": ".tailor_resume()",
+      "file_type": "code",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "backend_app_api_jobs_py",
+      "label": "jobs.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "api_jobs_scanrequest",
+      "label": "ScanRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L14"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "api_jobs_applyrequest",
+      "label": "ApplyRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L19"
+    },
+    {
+      "id": "api_jobs_outreachrequest",
+      "label": "OutreachRequest",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L24"
+    },
+    {
+      "id": "api_jobs_scan_jobs_stream",
+      "label": "scan_jobs_stream()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "api_jobs_get_scan_log",
+      "label": "get_scan_log()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L48"
+    },
+    {
+      "id": "api_jobs_get_discovered_jobs",
+      "label": "get_discovered_jobs()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L53"
+    },
+    {
+      "id": "api_jobs_get_ats_results",
+      "label": "get_ats_results()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L65"
+    },
+    {
+      "id": "api_jobs_get_tailored_resume",
+      "label": "get_tailored_resume()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L77"
+    },
+    {
+      "id": "api_jobs_get_tailored_cover_letter",
+      "label": "get_tailored_cover_letter()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L89"
+    },
+    {
+      "id": "api_jobs_generate_recruiter_outreach",
+      "label": "generate_recruiter_outreach()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L101"
+    },
+    {
+      "id": "api_jobs_run_ats_scoring_endpoint",
+      "label": "run_ats_scoring_endpoint()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L118"
+    },
+    {
+      "id": "api_jobs_apply_naukrigulf_single",
+      "label": "apply_naukrigulf_single()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L211"
+    },
+    {
+      "id": "api_jobs_apply_naukrigulf_batch",
+      "label": "apply_naukrigulf_batch()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L240"
+    },
+    {
+      "id": "api_jobs_apply_naukri_single",
+      "label": "apply_naukri_single()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L309"
+    },
+    {
+      "id": "api_jobs_apply_naukri_batch",
+      "label": "apply_naukri_batch()",
+      "file_type": "code",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L336"
+    },
+    {
+      "id": "api_jobs_rationale_32",
+      "label": "Start the Job Discovery Agent and stream results as Server-Sent Events.     Port",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L32"
+    },
+    {
+      "id": "api_jobs_rationale_49",
+      "label": "Return the current agent status log.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "api_jobs_rationale_54",
+      "label": "Return the contents of discovered_jobs.json.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "api_jobs_rationale_66",
+      "label": "Return the contents of ats_results.json.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L66"
+    },
+    {
+      "id": "api_jobs_rationale_78",
+      "label": "Return the contents of Mubasshir_Shaikh_Amazon_Resume.tex.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L78"
+    },
+    {
+      "id": "api_jobs_rationale_90",
+      "label": "Return the contents of Mubasshir_Shaikh_Amazon_CoverLetter.txt.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L90"
+    },
+    {
+      "id": "api_jobs_rationale_102",
+      "label": "Generate customized recruiter outreach using the Recruiter Outreach Agent.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L102"
+    },
+    {
+      "id": "api_jobs_rationale_119",
+      "label": "Run ATS Match Scoring on the latest discovered jobs.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L119"
+    },
+    {
+      "id": "api_jobs_rationale_212",
+      "label": "Open a single Naukrigulf job URL in a visible browser and attempt to apply.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L212"
+    },
+    {
+      "id": "api_jobs_rationale_241",
+      "label": "Load all Naukrigulf jobs from ats_results.json that meet the minimum     ATS sco",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L241"
+    },
+    {
+      "id": "api_jobs_rationale_310",
+      "label": "Open a single Naukri.com job URL in a visible browser and attempt to apply.",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L310"
+    },
+    {
+      "id": "api_jobs_rationale_337",
+      "label": "Apply to all Naukri.com jobs in ats_results.json that meet the minimum ATS score",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L337"
+    },
+    {
+      "id": "backend_app_core_config_py",
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "core_config_settings",
+      "label": "Settings",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L3"
+    },
+    {
+      "id": "basesettings",
+      "label": "BaseSettings",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "core_config_config",
+      "label": "Config",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "backend_app_core_database_py",
+      "label": "database.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "core_database_get_db",
+      "label": "get_db()",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L14"
+    },
+    {
+      "id": "backend_app_core_vector_db_py",
+      "label": "vector_db.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\vector_db.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "core_vector_db_get_qdrant_client",
+      "label": "get_qdrant_client()",
+      "file_type": "code",
+      "source_file": "backend\\app\\core\\vector_db.py",
+      "source_location": "L8"
+    },
+    {
+      "id": "backend_app_models_application_py",
+      "label": "application.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_application_applicationstatus",
+      "label": "ApplicationStatus",
+      "file_type": "code",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "models_application_job",
+      "label": "Job",
+      "file_type": "code",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "models_application_application",
+      "label": "Application",
+      "file_type": "code",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "models_application_outreach",
+      "label": "Outreach",
+      "file_type": "code",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L46"
+    },
+    {
+      "id": "backend_app_utils_llm_router_py",
+      "label": "llm_router.py",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_llm_router_llmrouter",
+      "label": "LLMRouter",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L15"
+    },
+    {
+      "id": "utils_llm_router_llmrouter_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "utils_llm_router_llmrouter_generate_with_gemini",
+      "label": ".generate_with_gemini()",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "utils_llm_router_llmrouter_generate_with_ollama",
+      "label": ".generate_with_ollama()",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L52"
+    },
+    {
+      "id": "utils_llm_router_llmrouter_route_task",
+      "label": ".route_task()",
+      "file_type": "code",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L64"
+    },
+    {
+      "id": "utils_llm_router_rationale_65",
+      "label": "Routes tasks to appropriate LLM.         Falls back gracefully if neither is ava",
+      "file_type": "rationale",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L65"
+    },
+    {
+      "id": "backend_playwright_profile_component_crx_cache_metadata_json",
+      "label": "metadata.json",
+      "file_type": "code",
+      "source_file": "backend\\playwright_profile\\component_crx_cache\\metadata.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "component_crx_cache_metadata_hashes",
+      "label": "hashes",
+      "file_type": "code",
+      "source_file": "backend\\playwright_profile\\component_crx_cache\\metadata.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_playwright_profile_extensions_crx_cache_metadata_json",
+      "label": "metadata.json",
+      "file_type": "code",
+      "source_file": "backend\\playwright_profile\\extensions_crx_cache\\metadata.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "extensions_crx_cache_metadata_hashes",
+      "label": "hashes",
+      "file_type": "code",
+      "source_file": "backend\\playwright_profile\\extensions_crx_cache\\metadata.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_tests_test_main_py",
+      "label": "test_main.py",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_main_test_health_check",
+      "label": "test_health_check()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "tests_test_main_test_llm_router_initialization",
+      "label": "test_llm_router_initialization()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L22"
+    },
+    {
+      "id": "tests_test_main_test_llm_router_routes_orchestration_to_gemini",
+      "label": "test_llm_router_routes_orchestration_to_gemini()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "tests_test_main_test_llm_router_routes_parsing_to_ollama",
+      "label": "test_llm_router_routes_parsing_to_ollama()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L41"
+    },
+    {
+      "id": "tests_test_main_test_jd_analysis_agent_returns_structured_output",
+      "label": "test_jd_analysis_agent_returns_structured_output()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "tests_test_main_test_ats_scorer_returns_result",
+      "label": "test_ats_scorer_returns_result()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L66"
+    },
+    {
+      "id": "tests_test_main_test_resume_tailor_returns_latex",
+      "label": "test_resume_tailor_returns_latex()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L81"
+    },
+    {
+      "id": "tests_test_main_test_recruiter_outreach_generates_message",
+      "label": "test_recruiter_outreach_generates_message()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L93"
+    },
+    {
+      "id": "tests_test_main_test_interview_prep_generates_materials",
+      "label": "test_interview_prep_generates_materials()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L108"
+    },
+    {
+      "id": "tests_test_main_test_linkedin_content_generates_post",
+      "label": "test_linkedin_content_generates_post()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L122"
+    },
+    {
+      "id": "tests_test_main_test_application_status_enum_values",
+      "label": "test_application_status_enum_values()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L134"
+    },
+    {
+      "id": "tests_test_main_test_job_model_has_required_fields",
+      "label": "test_job_model_has_required_fields()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L141"
+    },
+    {
+      "id": "tests_test_main_test_application_model_has_required_fields",
+      "label": "test_application_model_has_required_fields()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L148"
+    },
+    {
+      "id": "tests_test_main_test_jobs_outreach_endpoint",
+      "label": "test_jobs_outreach_endpoint()",
+      "file_type": "code",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L156"
+    },
+    {
+      "id": "backend_tests_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend\\tests\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_eslint_config_mjs",
+      "label": "eslint.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_eslint_config_eslintconfig",
+      "label": "eslintConfig",
+      "file_type": "code",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L5"
+    },
+    {
+      "id": "frontend_next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "frontend\\next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_config_ts",
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "frontend\\next.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_next_config_nextconfig",
+      "label": "nextConfig",
+      "file_type": "code",
+      "source_file": "frontend\\next.config.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "frontend_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "frontend_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "frontend_package_private",
+      "label": "private",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "frontend_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "frontend_package_scripts_dev",
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_package_scripts_build",
+      "label": "build",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "frontend_package_scripts_start",
+      "label": "start",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "frontend_package_scripts_lint",
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "frontend_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "frontend_package_dependencies_clsx",
+      "label": "clsx",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "frontend_package_dependencies_lucide_react",
+      "label": "lucide-react",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "frontend_package_dependencies_next",
+      "label": "next",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "frontend_package_dependencies_react",
+      "label": "react",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "frontend_package_dependencies_react_dom",
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "frontend_package_dependencies_tailwind_merge",
+      "label": "tailwind-merge",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "frontend_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "frontend_package_devdependencies_tailwindcss_postcss",
+      "label": "@tailwindcss/postcss",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "frontend_package_devdependencies_types_node",
+      "label": "@types/node",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "frontend_package_devdependencies_types_react",
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "frontend_package_devdependencies_types_react_dom",
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "frontend_package_devdependencies_eslint",
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "frontend_package_devdependencies_eslint_config_next",
+      "label": "eslint-config-next",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "frontend_package_devdependencies_tailwindcss",
+      "label": "tailwindcss",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "frontend_package_devdependencies_typescript",
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "frontend\\package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "frontend_postcss_config_mjs",
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_postcss_config_config",
+      "label": "config",
+      "file_type": "code",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_tsconfig_json",
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_target",
+      "label": "target",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_lib",
+      "label": "lib",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_allowjs",
+      "label": "allowJs",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_skiplibcheck",
+      "label": "skipLibCheck",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_strict",
+      "label": "strict",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_noemit",
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "label": "esModuleInterop",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_module",
+      "label": "module",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_moduleresolution",
+      "label": "moduleResolution",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "label": "resolveJsonModule",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_isolatedmodules",
+      "label": "isolatedModules",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_jsx",
+      "label": "jsx",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_incremental",
+      "label": "incremental",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_plugins",
+      "label": "plugins",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions_paths",
+      "label": "paths",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "frontend_tsconfig_paths",
+      "label": "@/*",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "frontend_tsconfig_include",
+      "label": "include",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "frontend_tsconfig_exclude",
+      "label": "exclude",
+      "file_type": "code",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "frontend_src_app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_layout_geistsans",
+      "label": "geistSans",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "app_layout_geistmono",
+      "label": "geistMono",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "app_layout_metadata",
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "app_layout_rootlayout",
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "frontend_src_app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_page_job",
+      "label": "Job",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "app_page_atsresult",
+      "label": "AtsResult",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "app_page_dashboard",
+      "label": "Dashboard()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "frontend_src_lib_utils_ts",
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_utils_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L4"
+    }
+  ],
+  "edges": [
+    {
+      "source": "step1_ps1",
+      "target": "job_agent_step1_find_graphifypython",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "step1.ps1",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_analyse_jobs_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\analyse_jobs.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_analyse_jobs_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\analyse_jobs.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_analyse_jobs_py",
+      "target": "collections",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\analyse_jobs.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "playwright_async_api",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "backend_debug_scraper_dump",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_py",
+      "target": "backend_debug_scraper_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_main",
+      "target": "backend_debug_scraper_dump",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_debug_scraper_rationale_1",
+      "target": "backend_debug_scraper_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\debug_scraper.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_inspect_html_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\inspect_html.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_inspect_html_py",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\inspect_html.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "backend_local_ats_scorer_atsresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_atsresult",
+      "target": "backend_local_ats_scorer_atsresult_to_dict",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "backend_local_ats_scorer_score_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_py",
+      "target": "backend_local_ats_scorer_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L177",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_score_job",
+      "target": "backend_local_ats_scorer_atsresult",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_main",
+      "target": "backend_local_ats_scorer_score_job",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L203",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_main",
+      "target": "backend_local_ats_scorer_atsresult_to_dict",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_local_ats_scorer_rationale_1",
+      "target": "backend_local_ats_scorer_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\local_ats_scorer.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "app_agents_jd_analyzer",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "app_agents_ats_scorer",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "backend_run_ats_scoring_load_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "backend_run_ats_scoring_load_top_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "backend_run_ats_scoring_score_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_py",
+      "target": "backend_run_ats_scoring_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_main",
+      "target": "backend_run_ats_scoring_load_profile",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_main",
+      "target": "backend_run_ats_scoring_load_top_jobs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_main",
+      "target": "backend_run_ats_scoring_score_job",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_ats_scoring_rationale_1",
+      "target": "backend_run_ats_scoring_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_ats_scoring.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "argparse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "app_agents_job_discovery",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "backend_run_job_search_colour",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_py",
+      "target": "backend_run_job_search_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_job_search_main",
+      "target": "backend_run_job_search_colour",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_job_search.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "app_agents_linkedin_applier",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_linkedin_applier_py",
+      "target": "backend_run_linkedin_applier_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_linkedin_applier.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "app_agents_naukrigulf_applier",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "backend_run_naukrigulf_applier_create_dummy_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "backend_run_naukrigulf_applier_parse_score",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "backend_run_naukrigulf_applier_load_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_py",
+      "target": "backend_run_naukrigulf_applier_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_load_jobs",
+      "target": "backend_run_naukrigulf_applier_parse_score",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_main",
+      "target": "backend_run_naukrigulf_applier_create_dummy_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_main",
+      "target": "backend_run_naukrigulf_applier_load_jobs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_rationale_1",
+      "target": "backend_run_naukrigulf_applier_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_rationale_59",
+      "target": "backend_run_naukrigulf_applier_create_dummy_pdf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_rationale_67",
+      "target": "backend_run_naukrigulf_applier_parse_score",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukrigulf_applier_rationale_75",
+      "target": "backend_run_naukrigulf_applier_load_jobs",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukrigulf_applier.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "app_agents_naukri_applier",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "backend_run_naukri_applier_create_dummy_pdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "backend_run_naukri_applier_parse_score",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "backend_run_naukri_applier_load_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_py",
+      "target": "backend_run_naukri_applier_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_load_jobs",
+      "target": "backend_run_naukri_applier_parse_score",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_main",
+      "target": "backend_run_naukri_applier_create_dummy_pdf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_main",
+      "target": "backend_run_naukri_applier_load_jobs",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_naukri_applier_rationale_1",
+      "target": "backend_run_naukri_applier_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_naukri_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "app_agents_resume_tailor",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_run_resume_tailor_py",
+      "target": "backend_run_resume_tailor_main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\run_resume_tailor.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "fastapi_middleware_cors",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "app_api_jobs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_main_py",
+      "target": "app_main_health_check",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\main.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_ats_scorer_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_ats_scorer_py",
+      "target": "agents_ats_scorer_atsmatchscoringagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_ats_scorer_atsmatchscoringagent",
+      "target": "agents_ats_scorer_atsmatchscoringagent_score_match",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\ats_scorer.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_interview_prep_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_interview_prep_py",
+      "target": "agents_interview_prep_interviewprepagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_interview_prep_interviewprepagent",
+      "target": "agents_interview_prep_interviewprepagent_generate_prep_materials",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\interview_prep.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_jd_analyzer_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_jd_analyzer_py",
+      "target": "agents_jd_analyzer_jdanalysisagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_jd_analyzer_jdanalysisagent",
+      "target": "agents_jd_analyzer_jdanalysisagent_analyze",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\jd_analyzer.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "threading",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "playwright_async_api",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "app_core_config",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "agents_job_discovery_run_in_proactor_thread",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_job_discovery_py",
+      "target": "agents_job_discovery_jobdiscoveryagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_get_status_log",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_clear_log",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L177",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_jobs",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L356",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "target": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "target": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "target": "agents_job_discovery_jobdiscoveryagent_get_browser_context",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_jobdiscoveryagent_clear_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_run_in_proactor_thread",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L299",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L299",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_jobdiscoveryagent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L307",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_naukrigulf",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L313",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_run",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_naukri",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L327",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_job_discovery_jobdiscoveryagent_scrape_jobs",
+      "target": "agents_job_discovery_jobdiscoveryagent_scrape_linkedin",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\job_discovery.py",
+      "source_location": "L360",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_knowledge_base_py",
+      "target": "qdrant_client_models",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_knowledge_base_py",
+      "target": "app_core_vector_db",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_knowledge_base_py",
+      "target": "uuid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_knowledge_base_py",
+      "target": "numpy",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_knowledge_base_py",
+      "target": "agents_knowledge_base_knowledgebaseagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent",
+      "target": "agents_knowledge_base_knowledgebaseagent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent",
+      "target": "agents_knowledge_base_knowledgebaseagent_ensure_collection",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent",
+      "target": "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent",
+      "target": "agents_knowledge_base_knowledgebaseagent_store_memory",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent",
+      "target": "agents_knowledge_base_knowledgebaseagent_retrieve_relevant_memories",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent_init",
+      "target": "agents_knowledge_base_knowledgebaseagent_ensure_collection",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent_store_memory",
+      "target": "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent_retrieve_relevant_memories",
+      "target": "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_rationale_29",
+      "target": "agents_knowledge_base_knowledgebaseagent_mock_embed",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_rationale_33",
+      "target": "agents_knowledge_base_knowledgebaseagent_store_memory",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_rationale_55",
+      "target": "agents_knowledge_base_knowledgebaseagent_retrieve_relevant_memories",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "playwright_async_api",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_applier_py",
+      "target": "agents_linkedin_applier_linkedinapplieragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent",
+      "target": "agents_linkedin_applier_linkedinapplieragent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent",
+      "target": "agents_linkedin_applier_linkedinapplieragent_handle_easy_apply",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent",
+      "target": "agents_linkedin_applier_linkedinapplieragent_handle_external_ats",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent",
+      "target": "agents_linkedin_applier_linkedinapplieragent_apply_to_job",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent_apply_to_job",
+      "target": "agents_linkedin_applier_linkedinapplieragent_handle_easy_apply",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_applier_linkedinapplieragent_apply_to_job",
+      "target": "agents_linkedin_applier_linkedinapplieragent_handle_external_ats",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_applier.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_content_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_linkedin_content_py",
+      "target": "agents_linkedin_content_linkedincontentagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_linkedin_content_linkedincontentagent",
+      "target": "agents_linkedin_content_linkedincontentagent_generate_post",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\linkedin_content.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "playwright_async_api",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukrigulf_applier_py",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_wait_for_hydration",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_find_apply_button",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_check_already_applied",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L293",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_wait_for_hydration",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L232",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L235",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_check_already_applied",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_find_apply_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L326",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L332",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_1",
+      "target": "backend_app_agents_naukrigulf_applier_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_50",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_62",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_wait_for_hydration",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_70",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_ensure_logged_in",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_99",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_find_apply_button",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_120",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_handle_application_form",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_181",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_to_job",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L181",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukrigulf_applier_rationale_300",
+      "target": "agents_naukrigulf_applier_naukrigulfapplieragent_apply_batch",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukrigulf_applier.py",
+      "source_location": "L300",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "sys",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "playwright_async_api",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_naukri_applier_py",
+      "target": "agents_naukri_applier_naukriapplieragent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_log",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_wait_for_hydration",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_check_already_applied",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_find_apply_button",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent",
+      "target": "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L306",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "target": "agents_naukri_applier_naukriapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "target": "agents_naukri_applier_naukriapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_wait_for_hydration",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_check_already_applied",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L263",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_find_apply_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "target": "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L272",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "target": "agents_naukri_applier_naukriapplieragent_log",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L321",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "target": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L331",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_1",
+      "target": "backend_app_agents_naukri_applier_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_73",
+      "target": "agents_naukri_applier_naukriapplieragent",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_83",
+      "target": "agents_naukri_applier_naukriapplieragent_wait_for_hydration",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_91",
+      "target": "agents_naukri_applier_naukriapplieragent_ensure_logged_in",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_121",
+      "target": "agents_naukri_applier_naukriapplieragent_find_apply_button",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_134",
+      "target": "agents_naukri_applier_naukriapplieragent_handle_application_form",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_224",
+      "target": "agents_naukri_applier_naukriapplieragent_apply_to_job",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_naukri_applier_rationale_313",
+      "target": "agents_naukri_applier_naukriapplieragent_apply_batch",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\naukri_applier.py",
+      "source_location": "L313",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_recruiter_outreach_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_recruiter_outreach_py",
+      "target": "agents_recruiter_outreach_recruiteroutreachagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_recruiter_outreach_recruiteroutreachagent",
+      "target": "agents_recruiter_outreach_recruiteroutreachagent_generate_outreach",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\recruiter_outreach.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_resume_tailor_py",
+      "target": "app_utils_llm_router",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_agents_resume_tailor_py",
+      "target": "agents_resume_tailor_resumetailoringagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_resume_tailor_resumetailoringagent",
+      "target": "agents_resume_tailor_resumetailoringagent_tailor_resume",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\agents\\resume_tailor.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "app_agents_job_discovery",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_scanrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_scanrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_applyrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_applyrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_outreachrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_outreachrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_scan_jobs_stream",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_get_scan_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_get_discovered_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_get_ats_results",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_get_tailored_resume",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_get_tailored_cover_letter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_generate_recruiter_outreach",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_run_ats_scoring_endpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_apply_naukrigulf_single",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_apply_naukrigulf_batch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L240",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_apply_naukri_single",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L309",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_api_jobs_py",
+      "target": "api_jobs_apply_naukri_batch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L336",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_32",
+      "target": "api_jobs_scan_jobs_stream",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_49",
+      "target": "api_jobs_get_scan_log",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_54",
+      "target": "api_jobs_get_discovered_jobs",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_66",
+      "target": "api_jobs_get_ats_results",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_78",
+      "target": "api_jobs_get_tailored_resume",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_90",
+      "target": "api_jobs_get_tailored_cover_letter",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_102",
+      "target": "api_jobs_generate_recruiter_outreach",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_119",
+      "target": "api_jobs_run_ats_scoring_endpoint",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_212",
+      "target": "api_jobs_apply_naukrigulf_single",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_241",
+      "target": "api_jobs_apply_naukrigulf_batch",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L241",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_310",
+      "target": "api_jobs_apply_naukri_single",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L310",
+      "weight": 1.0
+    },
+    {
+      "source": "api_jobs_rationale_337",
+      "target": "api_jobs_apply_naukri_batch",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\api\\jobs.py",
+      "source_location": "L337",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_config_py",
+      "target": "pydantic_settings",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_config_py",
+      "target": "core_config_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "core_config_settings",
+      "target": "basesettings",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_config_py",
+      "target": "core_config_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\config.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_database_py",
+      "target": "sqlalchemy_ext_asyncio",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_database_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_database_py",
+      "target": "app_core_config",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_database_py",
+      "target": "core_database_get_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\database.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_vector_db_py",
+      "target": "qdrant_client",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\vector_db.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_vector_db_py",
+      "target": "app_core_config",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\vector_db.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_core_vector_db_py",
+      "target": "core_vector_db_get_qdrant_client",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\core\\vector_db.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "sqlalchemy",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "sqlalchemy_orm",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "enum",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "datetime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "app_core_database",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "models_application_applicationstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "models_application_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "models_application_job",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "models_application_application",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "models_application_application",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_models_application_py",
+      "target": "models_application_outreach",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "models_application_outreach",
+      "target": "base",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\models\\application.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "re",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "requests",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "app_core_config",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "google",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "google_generativeai",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_app_utils_llm_router_py",
+      "target": "utils_llm_router_llmrouter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter",
+      "target": "utils_llm_router_llmrouter_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter",
+      "target": "utils_llm_router_llmrouter_generate_with_gemini",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter",
+      "target": "utils_llm_router_llmrouter_generate_with_ollama",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter",
+      "target": "utils_llm_router_llmrouter_route_task",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter_route_task",
+      "target": "utils_llm_router_llmrouter_generate_with_gemini",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_llmrouter_route_task",
+      "target": "utils_llm_router_llmrouter_generate_with_ollama",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "utils_llm_router_rationale_65",
+      "target": "utils_llm_router_llmrouter_route_task",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\app\\utils\\llm_router.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_playwright_profile_component_crx_cache_metadata_json",
+      "target": "component_crx_cache_metadata_hashes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\playwright_profile\\component_crx_cache\\metadata.json",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_playwright_profile_extensions_crx_cache_metadata_json",
+      "target": "extensions_crx_cache_metadata_hashes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\playwright_profile\\extensions_crx_cache\\metadata.json",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "pytest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "unittest_mock",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "httpx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "app_main",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_health_check",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_llm_router_initialization",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_llm_router_routes_orchestration_to_gemini",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_llm_router_routes_parsing_to_ollama",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_jd_analysis_agent_returns_structured_output",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_ats_scorer_returns_result",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_resume_tailor_returns_latex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_recruiter_outreach_generates_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_interview_prep_generates_materials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_linkedin_content_generates_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_application_status_enum_values",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_job_model_has_required_fields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_application_model_has_required_fields",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "backend_tests_test_main_py",
+      "target": "tests_test_main_test_jobs_outreach_endpoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend\\tests\\test_main.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "config",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "core_web_vitals",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "typescript",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_eslint_config_mjs",
+      "target": "frontend_eslint_config_eslintconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\eslint.config.mjs",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_next_env_d_ts",
+      "target": "d_projects_antigravity_job_agent_frontend_next_dev_types_routes_d_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\next-env.d.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_next_config_ts",
+      "target": "next",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\next.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_next_config_ts",
+      "target": "frontend_next_config_nextconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\next.config.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_private",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_dev",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_build",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_start",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_lint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_clsx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_clsx",
+      "target": "clsx",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_lucide_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_lucide_react",
+      "target": "lucide_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_next",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_next",
+      "target": "next",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_react",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_dom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_react_dom",
+      "target": "react_dom",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_tailwind_merge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_dependencies_tailwind_merge",
+      "target": "tailwind_merge",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_json",
+      "target": "frontend_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_tailwindcss_postcss",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_tailwindcss_postcss",
+      "target": "tailwindcss_postcss",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_node",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_types_node",
+      "target": "types_node",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_types_react",
+      "target": "types_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react_dom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_types_react_dom",
+      "target": "types_react_dom",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_eslint",
+      "target": "eslint",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_config_next",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_eslint_config_next",
+      "target": "eslint_config_next",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_tailwindcss",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_tailwindcss",
+      "target": "tailwindcss",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_typescript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_package_devdependencies_typescript",
+      "target": "typescript",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_postcss_config_mjs",
+      "target": "frontend_postcss_config_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\postcss.config.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_compileroptions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_target",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_lib",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions_lib",
+      "target": "ref_dom",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions_lib",
+      "target": "ref_dom_iterable",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions_lib",
+      "target": "ref_esnext",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_allowjs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_skiplibcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_strict",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_noemit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_module",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_moduleresolution",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_isolatedmodules",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_jsx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_incremental",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_plugins",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_paths",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_compileroptions_paths",
+      "target": "frontend_tsconfig_paths",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_paths",
+      "target": "ref_src",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_include",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_next_env_d_ts",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_ts",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_tsx",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_next_types_ts",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_next_dev_types_ts",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_include",
+      "target": "ref_mts",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_exclude",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_tsconfig_exclude",
+      "target": "ref_node_modules",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\tsconfig.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "google",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "d_projects_antigravity_job_agent_frontend_src_app_globals_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "app_layout_geistsans",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "app_layout_geistmono",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "app_layout_metadata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_layout_tsx",
+      "target": "app_layout_rootlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\layout.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_atsresult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_app_page_tsx",
+      "target": "app_page_dashboard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\app\\page.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "clsx",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "tailwind_merge",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "frontend_src_lib_utils_ts",
+      "target": "lib_utils_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_knowledge_base_knowledgebaseagent_init",
+      "target": "core_vector_db_get_qdrant_client",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend\\app\\agents\\knowledge_base.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_utils_cn",
+      "target": "frontend_package_dependencies_clsx",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend\\src\\lib\\utils.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
